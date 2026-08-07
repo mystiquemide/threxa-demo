@@ -1,8 +1,6 @@
--- demo model: mirrors the quickstart PowerBI measures table (unique
--- resolvable dataset in showcase-ecommerce lineage)
+-- BREAKING demo change: total_revenue removed, downstream PowerBI pages break
 select
   customer_id,
   order_id,
-  order_date,
-  total_revenue
+  order_date
 from "Customer Analytics Measures"
